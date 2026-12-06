@@ -52,7 +52,7 @@ The fix was prompt engineering: explicit output contracts, format anchors, and n
 AI analysis of macro geopolitical and economic events and their potential market impact. Claude maps global headlines to sector exposure and portfolio-level implications.
 
 ### Catalyst Calendar
-**No AI -- intentional.** Originally built with AI-generated catalyst data. After evaluating output quality, AI was removed entirely and the tab was rebuilt as a pure data feed pulling from Yahoo Finance (earnings dates), SEC EDGAR (8-K filings), SEC Form 4 (insider transactions), and live news headlines.
+**No AI -- intentional.** Originally built with AI-generated catalyst data. After evaluating output quality, AI was removed entirely and the tab was rebuilt as a pure data feed pulling from Yahoo Finance (earnings dates and news headlines) and SEC EDGAR (8-K and 6-K filings).
 
 The decision: AI-generated financial calendars introduced hallucinated dates and fabricated events that looked identical to real ones. A feed that is always accurate is more valuable than an AI output that is sometimes impressive. Knowing when not to use AI is part of the engineering.
 
