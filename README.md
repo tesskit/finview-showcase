@@ -94,7 +94,7 @@ Active. Running in production at [finview-ai.com](https://finview-ai.com).
 
 ## Why I Built This
 
-My husband was looking for a way to consolidate all the different views he checks throughout the day for stock research -- prices, extended-hours data, market analysis, world events, all in one place. He came up with the tabs and the requirements. We built it together, engineering each feature using AI and data sources including Anthropic Claude, Pyth Network, Yahoo Finance, SEC EDGAR, FRED, and Finnhub. The collaboration pushed the engineering in good directions: SSE infrastructure, deterministic AI output via prompt engineering, real-time data waterfall design, and the discipline to pull AI out of a tab when the output quality did not justify the risk.
+My husband was looking for a way to consolidate all the different views he checks for stock research -- prices, extended-hours data, market analysis, world events, all in one place. He came up with the tabs and the requirements. We built it together, engineering each feature using AI and data sources including Anthropic Claude, Pyth Network, Yahoo Finance, SEC EDGAR, FRED, and Finnhub. The collaboration pushed the engineering in good directions: SSE infrastructure, deterministic AI output via prompt engineering, real-time data waterfall design, and the discipline to pull AI out of a tab when the output quality did not justify the risk.
 
 The Catalyst decision is my favorite part. The AI-generated dates were wrong, causing Claude to hallucinate catalyst events that looked real but weren't. We pulled it out and rebuilt as a pure data feed from Yahoo Finance, SEC EDGAR, and live news. Knowing when not to use AI matters as much as knowing how to use it.
 
